@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>U to A* | Smart Notes for Top Grades</title>
+  <style>
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body { margin: 0; background: #f7f8fc; color: #222; }
+
+    header {
+      background: linear-gradient(135deg, #4f46e5, #9333ea);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 3rem; margin: 0; }
+
+    .container { max-width: 1100px; margin: auto; padding: 40px 20px; }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      border-left: 6px solid #4f46e5;
+      padding-left: 12px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #4f46e5;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    .hidden { display: none; }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>U to A*</h1>
+  <p>Structured notes. Real exams. Real improvement.</p>
+</header>
+
+<div class="container">
+
+  <h2 class="section-title">Login Required</h2>
+  <div id="loginBox" class="card">
+    <input id="email" type="text" placeholder="Email" />
+    <input id="password" type="password" placeholder="Password" />
+    <button class="btn" onclick="login()">Login</button>
+    <p style="font-size:0.85rem;color:#666">Demo login: any email + password = access</p>
+  </div>
+
+  <div id="content" class="hidden">
+
+    <h2 class="section-title">Subjects</h2>
+
+    <div class="card">
+      <h3>Computer Science</h3>
+      <ul>
+        <li><strong>Paper 1</strong> – Coming soon</li>
+        <li><strong>Paper 2</strong> – <a href="#preview" class="btn">View Preview</a></li>
+      </ul>
+    </div>
+
+    <h2 id="preview" class="section-title">Preview: CS Paper 2 Notes</h2>
+    <div class="card">
+      <p><strong>What’s inside:</strong></p>
+      <ul>
+        <li>Algorithms & pseudocode</li>
+        <li>Trace tables</li>
+        <li>Common examiner mistakes</li>
+        <li>Worked examples</li>
+      </ul>
+      <p><em>Preview only – full PDF unlocks after login</em></p>
+      <a href="CS/P2/cs-paper-2-notes.pdf" class="btn" download>Download Full Notes</a>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  function login() {
+    document.getElementById('loginBox').classList.add('hidden');
+    document.getElementById('content').classList.remove('hidden');
+  }
+</script>
+
+</body>
+</html>
